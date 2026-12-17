@@ -2,7 +2,7 @@
 
 让《流放之路2》游戏里物品名字后面带价钱，比如「混沌石（7.1E）」「神圣石（1D）」。E＝崇高石，D＝神圣石。
 
-**下载：** [Releases](https://github.com/heiwuseng/poe2-price-patch/releases/latest) 里的 `黑小僧物价补丁_实验性_vX.Y.Z.zip`
+**下载：** [Releases](https://github.com/heiwuseng/poe2-price-patch/releases/latest) 里的 `HeiXiaoSeng_PricePatch_vX.Y.Z.zip`（页面上显示为「黑小僧物价补丁_实验性」）
 
 ## 先看风险
 
